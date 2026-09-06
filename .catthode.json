@@ -1,0 +1,5 @@
+{
+  "name": "Neovim",
+  "icon": "fa-solid fa-code",
+  "description": "Warm OLED colorscheme for Neovim with Treesitter, LSP, and plugin highlights."
+}
