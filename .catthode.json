@@ -1,5 +1,11 @@
 {
   "name": "Neovim",
-  "icon": "fa-solid fa-code",
-  "description": "Warm OLED colorscheme for Neovim with Treesitter, LSP, and plugin highlights."
+  "description": "Editor colorscheme with Treesitter, LSP, terminal, and plugin highlights.",
+  "keywords": "neovim nvim vim editor treesitter lsp",
+  "icon": {
+    "glyph": "N"
+  },
+  "install": {
+    "text": "git clone https://github.com/catthode/nvim"
+  }
 }
